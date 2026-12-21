@@ -202,8 +202,8 @@ importers:
         specifier: ^4.17.21
         version: 4.17.21
       p-debounce:
-        specifier: ^4.0.0
-        version: 4.0.0
+        specifier: ^6.0.0
+        version: 6.0.0
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -4117,9 +4117,9 @@ packages:
   ospath@1.2.2:
     resolution: {integrity: sha512-o6E5qJV5zkAbIDNhGSIlyOhScKXgQrSRMilfph0clDfM0nEnBOlKlH4sWDmG95BW/CvwNz0vmm7dJVtU2KlMiA==}
 
-  p-debounce@4.0.0:
-    resolution: {integrity: sha512-4Ispi9I9qYGO4lueiLDhe4q4iK5ERK8reLsuzH6BPaXn53EGaua8H66PXIFGrW897hwjXp+pVLrm/DLxN0RF0A==}
-    engines: {node: '>=12'}
+  p-debounce@6.0.0:
+    resolution: {integrity: sha512-0US2ZjYKL4B24gEBXMUq3LPBGPY+R62s2ZA691BZcXftOqS6nbtQ/IpuP4TjZMacizzdCleR3yyyA4OnZcoHHA==}
+    engines: {node: '>=22'}
 
   p-limit@3.1.0:
     resolution: {integrity: sha512-TYOanM3wGwNGsZN2cVTYPArw454xnXj5qmWF1bEoAc4+cU/ol7GVh7odevjp1FNHduHc3KZMcFduxU5Xc6uJRQ==}
@@ -6012,7 +6012,7 @@ snapshots:
       jszip: 3.10.1
       keycloak-js: link:libs/keycloak-js
       lodash-es: 4.17.21
-      p-debounce: 4.0.0
+      p-debounce: 6.0.0
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-hook-form: 7.54.2(react@18.3.1)
@@ -9365,7 +9365,7 @@ snapshots:
 
   ospath@1.2.2: {}
 
-  p-debounce@4.0.0: {}
+  p-debounce@6.0.0: {}
 
   p-limit@3.1.0:
     dependencies:
