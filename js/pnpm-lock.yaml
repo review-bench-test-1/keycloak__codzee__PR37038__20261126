@@ -30,8 +30,8 @@ importers:
         specifier: ^4.1.0
         version: 4.1.0(eslint@9.20.1)
       eslint-plugin-lodash:
-        specifier: ^8.0.0
-        version: 8.0.0(eslint@9.20.1)
+        specifier: ^8.1.0
+        version: 8.1.0(eslint@9.20.1)
       eslint-plugin-mocha:
         specifier: ^10.5.0
         version: 10.5.0(eslint@9.20.1)
@@ -2850,8 +2850,8 @@ packages:
     peerDependencies:
       eslint: '>=9'
 
-  eslint-plugin-lodash@8.0.0:
-    resolution: {integrity: sha512-7DA8485FolmWRzh+8t4S8Pzin2TTuWfb0ZW3j/2fYElgk82ZanFz8vDcvc4BBPceYdX1p/za+tkbO68maDBGGw==}
+  eslint-plugin-lodash@8.1.0:
+    resolution: {integrity: sha512-2ULyk2quC7j43VADNOJxpmohba5dbIZ34vx/iFx83Gyf3UAexNX0x1UNDUQFbv1j0vCaxDlY9hZlXGfylKaYYw==}
     engines: {node: '>=10'}
     peerDependencies:
       eslint: '>=9.0.0'
@@ -3865,6 +3865,9 @@ packages:
 
   lodash@4.17.21:
     resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+
+  lodash@4.18.1:
+    resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
 
   log-symbols@4.1.0:
     resolution: {integrity: sha512-8XPvpAA8uyhfteu8pIvQxpJZ7SYYdpUivZpGy6sFsBuKRY/7rQGavedeB8aK+Zkyq6upMFVL/9AW6vOYzfRyLg==}
@@ -7974,10 +7977,10 @@ snapshots:
       eslint: 9.20.1
       globals: 15.12.0
 
-  eslint-plugin-lodash@8.0.0(eslint@9.20.1):
+  eslint-plugin-lodash@8.1.0(eslint@9.20.1):
     dependencies:
       eslint: 9.20.1
-      lodash: 4.17.21
+      lodash: 4.18.1
 
   eslint-plugin-mocha@10.5.0(eslint@9.20.1):
     dependencies:
@@ -9095,6 +9098,8 @@ snapshots:
   lodash.once@4.1.1: {}
 
   lodash@4.17.21: {}
+
+  lodash@4.18.1: {}
 
   log-symbols@4.1.0:
     dependencies:
